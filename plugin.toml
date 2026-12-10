@@ -1,0 +1,8 @@
+schema = 1
+id = "z-my-style"
+name = "My Style"
+version = "1.0.0"
+description = "Personal Tern sidebar and Overseer card styles (update-safe)."
+icon = "ink"
+window = "window.luau"
+styles = ["styles.css"]
