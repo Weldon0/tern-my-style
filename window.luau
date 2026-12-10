@@ -1,6 +1,7 @@
 -- Real brand logos for coding agents in Tern's left sidebar & tabs.
 local icons = {
 	{ "agy", "provider-google-antigravity" },
+	{ "agent", "provider-google-antigravity" },
 	{ "claude", "provider-anthropic" },
 	{ "codex", "provider-openai" },
 	{ "gemini", "provider-gemini" },
